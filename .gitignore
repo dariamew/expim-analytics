@@ -1,0 +1,13 @@
+node_modules/
+data/
+*.sqlite*
+*.db*
+.env*
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.check/
+*.zip
+coverage/
